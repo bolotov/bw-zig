@@ -1,4 +1,4 @@
-# Zig Target Backend (`targets/zig/`)
+# Zig Transpiler for [band-wagon](https://github.com/bolotov/band-wagon)
 
 Transpiles Python AST to Zig code.
 
